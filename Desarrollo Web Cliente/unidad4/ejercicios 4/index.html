@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript - Funciones</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+    <h1>Unidad 3</h1>
+    <div class="controls">
+      <a class="button-link" href="../index.html">Volver</a>
+    </div>
+
+<div class="container">
+
+    <h1>Ejercicios de JavaScript</h1>
+    <p class="menu-description">
+        Prácticas de funciones, argumentos, operadores y validaciones.
+    </p>
+
+    <div class="exercise-list">
+
+        <!-- EJERCICIO 1 -->
+        <section class="exercise-item">
+            <h3>1. Cálculo de nómina</h3>
+            <p>Calcula el salario neto mensual a partir del salario bruto anual,
+                la retención y el número de pagas.</p>
+
+            <div class="controls">
+                <button onclick="calcularNomina()">Calcular nómina</button>
+            </div>
+            <p id="demo1"></p>
+        </section>
+
+        <!-- EJERCICIO 2 -->
+        <section class="exercise-item">
+            <h3>2. Suma de dos argumentos</h3>
+            <p>Si el segundo argumento no existe o no es un número, se convierte en 0.</p>
+
+            <div class="controls">
+                <button onclick="probarSuma()">Probar suma</button>
+            </div>
+            <p id="demo2"></p>
+        </section>
+
+        <!-- EJERCICIO 3 -->
+        <section class="exercise-item">
+            <h3>3. Suma utilizando el operador OR (||)</h3>
+            <p>Utilizamos el operador OR para asignar 0 cuando el segundo argumento
+                no tiene un valor válido.</p>
+
+            <div class="controls">
+                <button onclick="probarSumaOR()">Probar operador OR</button>
+            </div>
+            <p id="demo3"></p>
+        </section>
+
+        <!-- EJERCICIO 4 -->
+        <section class="exercise-item">
+            <h3>4. Media de varios números</h3>
+            <p>Calcula la media de todos los números recibidos mediante arguments.</p>
+
+            <div class="controls">
+                <button onclick="probarMedia()">Calcular medias</button>
+            </div>
+            <p id="demo4"></p>
+        </section>
+
+        <!-- EJERCICIO 5 -->
+        <section class="exercise-item">
+            <h3>5. Validación de matrícula</h3>
+            <p>La matrícula debe tener cinco números y una letra P o S.
+                El primer número debe ser impar.</p>
+
+            <input type="text" id="matricula" placeholder="Ejemplo: 12345P">
+
+            <div class="controls">
+                <button onclick="validarMatricula()">Validar matrícula</button>
+            </div>
+            <p id="demo5"></p>
+        </section>
+
+        <!-- EJERCICIO 6 -->
+        <section class="exercise-item">
+            <h3>6. Validación de teléfono fijo</h3>
+            <p>Debe empezar por 8 o 9, contener nueve números y no tener dos ceros
+                en la segunda y tercera posición.</p>
+
+            <input type="text" id="telefono" placeholder="Ejemplo: 912345678">
+
+            <div class="controls">
+                <button onclick="validarTelefono()">Validar teléfono</button>
+            </div>
+            <p id="demo6"></p>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>
