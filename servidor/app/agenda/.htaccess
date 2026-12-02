@@ -1,0 +1,3 @@
+RewriteEngine On
+
+RewriteRule ^([a-zA-Z]{2})/?$ index.php?idioma=$1 [L,QSA]

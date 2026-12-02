@@ -1,0 +1,33 @@
+services:
+  web:
+    build: ./web
+    ports:
+      - 80:80
+    container_name: web
+    hostname: web
+    stdin_open: true       #-i
+    tty: true              #-t
+    volumes:
+      - ../app:/var/www/html
+
+  mysql:
+    image: mysql:latest
+    volumes:
+      - ./data:/var/lib/mysql
+    environment:
+      - MYSQL_DATABASE=instituto
+      - MYSQL_USER=alumno
+      - MYSQL_PASSWORD=alumno
+      - MYSQL_ROOT_PASSWORD=root123456
+    ports:
+      - 33306:3306
+
+  phpmyadmin:
+    image: phpmyadmin
+    ports:
+      - 8100:80
+    depends_on:
+      - mysql
+    environment:
+      - PMA_HOST=mysql
+      - PMA_ARBITRARY=true

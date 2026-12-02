@@ -1,0 +1,21 @@
+# Datos de MySQL
+docker/data/
+
+# Dependencias de Composer
+**/vendor/
+
+# Configuración de IDE
+**/.idea/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Claves y certificados
+*.pem
+*.key
+
+# Archivos temporales
+*.log
+.DS_Store
