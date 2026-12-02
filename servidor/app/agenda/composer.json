@@ -1,0 +1,17 @@
+{
+    "name": "alumno/agenda",
+    "autoload": {
+        "psr-4": {
+            "Alumno\\Agenda\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "danpanzgz",
+            "email": "danbolocan13@gmail.com"
+        }
+    ],
+    "require": {
+        "stichoza/google-translate-php": "^5.2"
+    }
+}
